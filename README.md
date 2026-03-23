@@ -1,5 +1,22 @@
-## Hi there 👋
+### Ann M 🇳🇴/🇵🇭
+- 😄 she/her
+- ⚡ Aspiring Web Dev / Web Designer
 
+
+## 🌱 Currently Learning...
+<div style="display: flex; margin-top: 50px; margin-bottom: 30px;" align="left">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/60px-Typescript_logo_2020.svg.png" alt="TypeScript" style="width: 53px; height: 50px;" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Official_CSS_Logo.svg" alt="CSS" style="width: 50px; height: 50px;" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/250px-HTML5_logo_and_wordmark.svg.png" alt="HTML" style="width: 53px; height: 50px;" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/960px-React-icon.svg.png?_=20220125121207" alt="React" style="width: 55px; height: 50px;" />
+</div>
+
+
+## 🔭 Currently Working on...
+- Building Portfolio
+- Personal Projects
+
+  
 <!--
 **annaccident-code/annaccident-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
